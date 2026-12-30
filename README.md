@@ -34,31 +34,6 @@ Each link opens that domain's tasks on GitHub.
 | **Data, Design & Product** | [UX Design](https://github.com/Nexlevr/Internship-Tasks/blob/main/UX_Design/README.md) · [Data Analyst](https://github.com/Nexlevr/Internship-Tasks/blob/main/Data_Analyst/README.md) · [AI Product](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Product/README.md) · [Strategy & Operations](https://github.com/Nexlevr/Internship-Tasks/blob/main/Strategy_%26_Operations/README.md) · [AI-Native Full Stack](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Native_Full_Stack/README.md) · [AI Filmmaking & Video Editing](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Filmmaking_%26_Video_Editing/README.md) · [Cloud & DevOps](https://github.com/Nexlevr/Internship-Tasks/blob/main/Cloud_%26_DevOps/README.md) · [Data Engineering & MLOps](https://github.com/Nexlevr/Internship-Tasks/blob/main/Data_Engineering_%26_MLOps/README.md) |
 | **Communication, Creativity & Learning** | [Content & Storytelling](https://github.com/Nexlevr/Internship-Tasks/blob/main/Content_%26_Storytelling/README.md) · [AI Digital Marketing](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Digital_Marketing/README.md) · [Partnerships & Outreach](https://github.com/Nexlevr/Internship-Tasks/blob/main/Partnerships_%26_Outreach/README.md) · [Global Communications](https://github.com/Nexlevr/Internship-Tasks/blob/main/Global_Communications/README.md) · [Learning Design](https://github.com/Nexlevr/Internship-Tasks/blob/main/Learning_Design/README.md) · [Leadership & Community Building](https://github.com/Nexlevr/Internship-Tasks/blob/main/Leadership_%26_Community_Building/README.md) |
 
-## Run it yourself
-
-There is nothing to build and no API key. Download the repo and open `index.html`, or serve it locally:
-
-```bash
-git clone https://github.com/Nexlevr/Internship-Task-Hub.git
-cd Internship-Task-Hub
-python -m http.server 8000
-```
-
-Then open http://localhost:8000. To deploy, upload the folder to any static web host.
-
-## What's inside
-
-| File | What it does |
-|---|---|
-| [index.html](index.html) | Header, hero, navigation and footer |
-| [style.css](style.css) | Styling and responsive layout |
-| [app.js](app.js) | Search, categories, bookmarks and task previews |
-| [domains.js](domains.js) | Every domain, its task titles and its links |
-| [icons.js](icons.js) and [art.js](art.js) | Icons and sticker positions. Keep the sticker sheets in domain order |
-| [fonts/](fonts) | DM Sans and its [licence](fonts/dm-sans-OFL.txt). The icon licence is in [lucide-license.txt](lucide-license.txt) |
-
-The task list is a snapshot, so update `domains.js` when tasks change. The task pages and PDFs need an internet connection.
-
 ## Related repos
 
 | Repo | What's inside |
