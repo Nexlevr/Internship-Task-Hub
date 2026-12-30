@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#fffbef">
+<title>Internship Task Hub · NexLevr</title>
+<meta name="description" content="Search 44 NexLevr internship domains. Find the online track, GitHub tasks and PDF for your domain, or open an individual task.">
+<link rel="icon" type="image/png" href="anchor.png">
+<link rel="preload" as="font" type="font/ttf" href="fonts/DMSans_700Bold.ttf" crossorigin>
+<link rel="stylesheet" href="style.css">
+<script src="icons.js" defer></script>
+<script src="art.js" defer></script>
+<script src="domains.js" defer></script>
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#browse">Skip to domains</a>
+<header>
+<div class="nav">
+<a href="./" class="logo" aria-label="NexLevr home"><span class="mark"><img src="anchor.png" alt=""></span><span class="word"><img src="nexlevr.webp" alt="NexLevr"></span></a>
+<button class="mobile" aria-label="Open navigation" aria-expanded="false" aria-controls="navlinks"><i data-icon="menu"></i></button>
+<nav id="navlinks" aria-label="Resources">
+<a href="https://github.com/Nexlevr/Internship-Tasks" target="_blank" rel="noopener"><i data-icon="github"></i>GitHub Tasks</a>
+<a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF" target="_blank" rel="noopener"><i data-icon="file-text"></i>PDF Library</a>
+<a href="https://github.com/Nexlevr/Intern-Directory" target="_blank" rel="noopener"><i data-icon="users"></i>Intern Directory</a>
+<a class="visit" href="https://www.nexlevr.app/" target="_blank" rel="noopener">Visit NexLevr<i data-icon="globe"></i></a>
+</nav>
+</div>
+</header>
+<main>
+<section class="hero" aria-labelledby="title">
+<div class="art" aria-hidden="true">
+<svg class="curl left" viewBox="0 0 350 180" fill="none"><path d="M-20 111C48 139 151 100 192 61C255 2 167 -21 156 46C145 114 267 102 337 -12" /></svg>
+<svg class="curl right" viewBox="0 0 350 180" fill="none"><path d="M21 -26C59 76 200 122 225 59C245 9 162 22 183 88C199 140 307 115 368 56"/></svg>
+<div class="figure girl"><img src="interns.png" alt="" fetchpriority="high"></div>
+<div class="figure boy"><img src="interns.png" alt=""></div>
+<svg class="glint g1" viewBox="0 0 52 60"><path d="M25 3C23 23 18 25 4 30C18 33 22 36 24 56C28 37 30 35 47 30C30 27 29 23 25 3Z"/></svg>
+<svg class="glint g2" viewBox="0 0 52 60"><path d="M25 3C23 23 18 25 4 30C18 33 22 36 24 56C28 37 30 35 47 30C30 27 29 23 25 3Z"/></svg>
+</div>
+<div class="intro">
+<div class="stats"><span>7 categories</span><b></b><span>44 domains</span><b></b><span>352 tasks</span></div>
+<h1 id="title">Internship <em>Task Hub<svg aria-hidden="true" viewBox="0 0 310 19" preserveAspectRatio="none"><path d="M3 16 Q108 -6 297 5 Q324 9 288 10 Q126 6 8 19 Q-1 20 3 16Z"/></svg></em></h1>
+<p>Find your domain. Open tasks on NexLevr, on GitHub or as a PDF.</p>
+<form class="search" role="search">
+<i data-icon="search"></i><input id="query" type="search" placeholder="Search domains, skills or tasks..." aria-label="Search domains, skills or tasks" autocomplete="off" maxlength="120">
+<kbd aria-hidden="true">/</kbd><button type="button" id="clear" aria-label="Clear search" hidden><i data-icon="x"></i></button>
+</form>
+</div>
+</section>
+<section id="browse" aria-labelledby="explore">
+<div class="toolbar">
+<h2 id="explore">Explore domains <span id="count" aria-live="polite">44</span></h2>
+<div class="controls">
+<div class="filter">
+<button id="toggle" aria-expanded="false" aria-controls="categories"><i data-icon="sliders-horizontal"></i><span>All categories</span><i data-icon="chevron-down"></i></button>
+<div id="categories" hidden></div>
+</div>
+<button id="saved" aria-pressed="false"><i data-icon="bookmark"></i>Saved<span></span></button>
+<div class="views" role="group" aria-label="Layout">
+<button aria-pressed="true" data-view="grid" aria-label="Grid view" title="Grid view"><i data-icon="layout-grid"></i></button>
+<button aria-pressed="false" data-view="list" aria-label="List view" title="List view"><i data-icon="list"></i></button>
+</div>
+</div>
+</div>
+<div id="results" class="grid"></div>
+<div id="empty" hidden><i data-icon="folder-open"></i><h3></h3><p></p><button>Show all domains</button></div>
+<noscript>Enable JavaScript for search and bookmarks or <a href="https://www.nexlevr.app/tasks">open NexLevr’s task catalogue</a>.</noscript>
+</section>
+</main>
+<footer>
+<div class="foot-wrap">
+<div class="foot-main">
+<a href="https://www.nexlevr.app/" class="logo" aria-label="Visit NexLevr"><span class="mark"><img src="anchor.png" alt=""></span><span class="word"><img src="nexlevr.webp" alt="NexLevr"></span></a>
+<div class="foot-links"><a href="https://www.nexlevr.app/tasks" target="_blank" rel="noopener">All tasks</a><a href="https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF" target="_blank" rel="noopener">PDF Library</a><a href="https://github.com/Nexlevr/Intern-Directory" target="_blank" rel="noopener">Intern Directory</a></div>
+<div class="socials" role="group" aria-label="Connect with NexLevr">
+<a href="https://www.instagram.com/nexlevr/" aria-label="NexLevr on Instagram" title="Instagram" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.6" cy="6.6" r="1.2" fill="currentColor" stroke="none"/></svg></a>
+<a href="https://www.linkedin.com/company/103313540/" aria-label="NexLevr on LinkedIn" title="LinkedIn" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" stroke="none" d="M4 2h16a2 2 0 012 2v16a2 2 0 01-2 2H4a2 2 0 01-2-2V4a2 2 0 012-2Z"/><g fill="white" stroke="none"><circle cx="6.6" cy="6.6" r="1.7"/><path d="M5.1 9.5h3V19h-3zm5 0H13v1.3c1.6-2.7 6.1-2.3 6.1 2.5V19h-3v-5.1c0-2.8-3-2.5-3 0V19h-3Z"/></g></svg></a>
+<a href="https://wa.me/917603914829?text=Hi+NexLevr" aria-label="Chat with NexLevr on WhatsApp" title="WhatsApp" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 21l1.3-4.7A9.3 9.3 0 1 1 8 20Z"/><path fill="currentColor" stroke="none" d="M8 7q1-.8 1.5.3l1 2q.2.6-1 1.8 1.1 2.1 3.6 3l1.3-1.5 2.9 1.4q.5 2.7-2.6 3C10 16.3 4 10.5 8 7Z"/></svg></a>
+<a href="mailto:nexlevr@janeeshp.com" aria-label="Email NexLevr" title="Email"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4.5" width="20" height="15" rx="3"/><path d="m3 7 9 6 9-6"/></svg></a>
+</div></div>
+<div class="foot-base"><span>© 2026 NexLevr</span><a href="#title" id="top">Back to top</a></div>
+</div>
+</footer>
+<dialog aria-labelledby="detailTitle"><div class="modal"></div></dialog>
+<div id="notice" role="status"></div>
+</body>
+</html>
