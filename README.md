@@ -1,6 +1,6 @@
 <h1 align="center"><a href="https://nexlevr.github.io/Internship-Task-Hub/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp" alt="Nexlevr Internship Task Hub" width="100%"></a></h1>
 
-<p align="center">Find your internship domain and open its tasks on the Nexlevr website, on GitHub or as a PDF.<br>44 domains, 352 tasks and 7 categories in one searchable page.</p>
+<p align="center">Find your course and open it on GitHub, as a PDF or on the Nexlevr website.<br>101 courses and 648 tasks in one searchable page.</p>
 
 <p align="center"><a href="https://nexlevr.github.io/Internship-Task-Hub/"><strong>Open the Task Hub →</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com/"><strong>Submit on NexProof →</strong></a></p>
 
@@ -10,9 +10,18 @@
 <a href="https://nexlevr.janeeshp.com/proof"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/cards/certificate.webp" width="270" alt="Check a certificate"></a>
 </p>
 
-## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/12-rocket.webp" height="44" align="absmiddle" alt=""> Find your domain
+## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/12-rocket.webp" height="44" align="absmiddle" alt=""> Four types of course
 
-Pick a tile to open that domain's tasks on GitHub.
+| Course type | Who it is for | What you get |
+|---|---|---|
+| **[New Era](https://nexlevr.github.io/Internship-Task-Hub/#new-era)** | College students and graduates | 44 courses in newer fields such as AI and cyber security, 352 tasks |
+| **[Traditional](https://nexlevr.github.io/Internship-Task-Hub/#traditional)** | College students and graduates | 37 long-running skills such as Python, AutoCAD and Tally, 296 tasks |
+| **[Class 6 to 9](https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9)** | School students | 8 reference guides |
+| **[Class 10 to 12](https://nexlevr.github.io/Internship-Task-Hub/#class-10-to-12)** | School students | 12 reference guides |
+
+## New Era courses
+
+Pick a tile to open that course's tasks on GitHub.
 
 <h3 align="center"><a href="https://nexlevr.github.io/Internship-Task-Hub/"><img src="readme/domains/category-ai-fluency-and-building.webp" width="820" alt="AI Fluency &amp; Building"></a></h3>
 
@@ -94,7 +103,7 @@ Pick a tile to open that domain's tasks on GitHub.
 </p>
 
 <details>
-<summary><strong>See all 44 domains as a plain list</strong></summary>
+<summary><strong>See all 44 New Era courses as a plain list</strong></summary>
 <br>
 
 - **AI Fluency & Building:** [AI Adoption](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Adoption/README.md), [Prompt Engineering](https://github.com/Nexlevr/Internship-Tasks/blob/main/Prompt_Engineering/README.md), [AI Systems Analyst](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Systems_Analyst/README.md), [Agentic AI Developer](https://github.com/Nexlevr/Internship-Tasks/blob/main/Agentic_AI_Developer/README.md), [AI Integration](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Integration/README.md), [AI Knowledge Systems](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Knowledge_Systems/README.md), [Autonomous Systems & Robotics](https://github.com/Nexlevr/Internship-Tasks/blob/main/Autonomous_Systems_%26_Robotics/README.md), [Workflow Automation (No-Code)](https://github.com/Nexlevr/Internship-Tasks/blob/main/Workflow_Automation_No_Code/README.md)
@@ -106,6 +115,29 @@ Pick a tile to open that domain's tasks on GitHub.
 - **Communication, Creativity & Learning:** [Content & Storytelling](https://github.com/Nexlevr/Internship-Tasks/blob/main/Content_%26_Storytelling/README.md), [AI Digital Marketing](https://github.com/Nexlevr/Internship-Tasks/blob/main/AI_Digital_Marketing/README.md), [Partnerships & Outreach](https://github.com/Nexlevr/Internship-Tasks/blob/main/Partnerships_%26_Outreach/README.md), [Global Communications](https://github.com/Nexlevr/Internship-Tasks/blob/main/Global_Communications/README.md), [Learning Design](https://github.com/Nexlevr/Internship-Tasks/blob/main/Learning_Design/README.md), [Leadership & Community Building](https://github.com/Nexlevr/Internship-Tasks/blob/main/Leadership_%26_Community_Building/README.md)
 
 </details>
+
+## Traditional courses
+
+Each course has 8 tasks over 3 levels, the same as New Era.
+
+| Category | Courses |
+|---|---|
+| **Programming & Core CS** | [Python Programming](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Python_Programming/README.md) · [Java Programming](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Java_Programming/README.md) · [C & C++ Programming](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/C_and_C_Plus_Plus_Programming/README.md) · [C# & .NET](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/C_Sharp_and_DotNET/README.md) · [Data Structures & Algorithms](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Data_Structures_and_Algorithms/README.md) |
+| **Web & App Development** | [Frontend Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Frontend_Development/README.md) · [Backend Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Backend_Development/README.md) · [PHP & MySQL](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/PHP_and_MySQL/README.md) · [WordPress Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/WordPress_Development/README.md) · [Android App Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Android_App_Development/README.md) · [iOS App Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/iOS_App_Development/README.md) · [Flutter App Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Flutter_App_Development/README.md) · [Game Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Game_Development/README.md) · [AR & VR Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/AR_and_VR_Development/README.md) · [Blockchain Development](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Blockchain_Development/README.md) |
+| **Data & Machine Learning** | [Data Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Data_Science/README.md) · [Machine Learning](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Machine_Learning/README.md) · [Deep Learning](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Deep_Learning/README.md) · [SQL & Database Management](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/SQL_and_Database_Management/README.md) |
+| **IT, Testing & Security** | [Software Testing & QA](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Software_Testing_and_QA/README.md) · [Linux Administration](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Linux_Administration/README.md) · [Ethical Hacking](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Ethical_Hacking/README.md) |
+| **Electronics & Automation** | [Embedded Systems](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Embedded_Systems/README.md) · [Internet of Things (IoT)](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Internet_of_Things_IoT/README.md) · [VLSI Design](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/VLSI_Design/README.md) · [PCB Design](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/PCB_Design/README.md) · [PLC & Industrial Automation](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/PLC_and_Industrial_Automation/README.md) · [MATLAB & Simulink](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/MATLAB_and_Simulink/README.md) |
+| **CAD & Design** | [AutoCAD](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/AutoCAD/README.md) · [SolidWorks](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/SolidWorks/README.md) · [CATIA](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/CATIA/README.md) · [Revit & BIM](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Revit_and_BIM/README.md) · [Graphic Design](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Graphic_Design/README.md) |
+| **Business Software** | [SAP](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/SAP/README.md) · [Salesforce](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Salesforce/README.md) · [Tally & GST](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Tally_and_GST/README.md) · [Advanced Excel](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Advanced_Excel/README.md) |
+
+## School students
+
+Reference guides with topics, key facts, trusted free links and study tips. There is nothing to submit.
+
+| Class | Guides |
+|---|---|
+| **Class 6 to 9** | [Mathematics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Mathematics.md) · [Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Science.md) · [Social Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Social_Science.md) · [English](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/English.md) · [Computer Basics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Computer_Basics.md) · [Coding for Beginners](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Coding_for_Beginners.md) · [AI Basics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/AI_Basics.md) · [Online Safety](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Online_Safety.md) |
+| **Class 10 to 12** | [Class 10 Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Class_10_Science.md) · [Class 10 Social Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Class_10_Social_Science.md) · [Mathematics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Mathematics.md) · [Physics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Physics.md) · [Chemistry](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Chemistry.md) · [Biology](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Biology.md) · [Computer Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Computer_Science.md) · [Accountancy & Business Studies](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Accountancy_and_Business_Studies.md) · [Economics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Economics.md) · [English](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/English.md) · [Board & Entrance Exam Prep](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Board_and_Entrance_Exam_Prep.md) · [Careers After Class 12](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Careers_After_Class_12.md) |
 
 ## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/20-trophy.webp" height="44" align="absmiddle" alt=""> Submit your work on NexProof
 
@@ -129,10 +161,11 @@ Pick a tile to open that domain's tasks on GitHub.
 
 | Feature | How it helps |
 |---|---|
-| Search | Look up a domain, skill or task. Press `/` to jump to the search box |
-| Categories | Filter by category or go straight to one domain |
-| Task preview | See a domain's 8 tasks, split into Beginner, Intermediate and Advanced |
-| Saved domains | Bookmark domains. They stay in your browser, so they don't follow you to another device |
+| Search | Look up a course, skill or task across all four types. Press `/` to jump to the search box |
+| Course types | Switch between New Era, Traditional, Class 6 to 9 and Class 10 to 12 |
+| Categories | Filter by category or go straight to one course |
+| Preview | See a course's 8 tasks by level, or a school guide's topics and links |
+| Saved courses | Bookmark courses. They stay in your browser, so they don't follow you to another device |
 | Grid and list views | Pick the layout you like |
 
 ## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/21-laptop.webp" height="44" align="absmiddle" alt=""> Related repos
@@ -140,8 +173,8 @@ Pick a tile to open that domain's tasks on GitHub.
 | Repo | What's inside |
 |---|---|
 | [Nexlevr](https://github.com/Nexlevr/Nexlevr) | Start here. What we do, how the internship works and the FAQ |
-| [Internship-Tasks](https://github.com/Nexlevr/Internship-Tasks) | Tasks for all 44 internship roles |
-| [NexLevr-Internship-Tasks-PDF](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF) | The same tasks as PDFs |
+| [Internship-Tasks](https://github.com/Nexlevr/Internship-Tasks) | Tasks for 81 courses and guides for school students |
+| [NexLevr-Internship-Tasks-PDF](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF) | The same tasks and guides as 101 PDFs |
 | [Intern-Directory](https://github.com/Nexlevr/Intern-Directory) | The official list of interns and their IDs |
 | [Nexlevr-Assets](https://github.com/Nexlevr/Nexlevr-Assets) | Stickers, banners and brand colours |
 

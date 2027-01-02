@@ -21,9 +21,11 @@ const ribbons=[
  'M-15 27C73 6 33 102 93 94S178 8 248 49S329 105 329 75S263 77 337 99S390 57 405 61'
 ];
 function illustration(i) {
- const [x,y,r,b]=stickerFrames[i], w=r-x,h=b-y, size=Math.max(w,h);
+ // Courses without a hand-drawn sticker show their icon on a tile.
+ const [x,y,r,b]=stickerFrames[i]||[0,0,1,1], w=r-x,h=b-y, size=Math.max(w,h);
  const star='<path d="M0 -10Q1.4 -1.5 9 0Q1.4 1.5 0 10Q-1.4 1.5 -9 0Q-1.4 -1.5 0 -10Z"/>';
  const side=i%2?1:-1;
+ const tile=`<div class="drawing" aria-hidden="true"><div class="tile"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">${icons[domains[i].icon]||''}</svg></div></div>`;
  return `<svg aria-hidden="true" class="ribbon" viewBox="0 0 380 126" preserveAspectRatio="xMidYMid slice" fill="none">
  <path d="${ribbons[i%6]}" stroke="var(--accent)" stroke-linecap="round" stroke-width="2.4" stroke-dasharray="${i%3===2?'6 7':'5 7'}"/>
  <g transform="translate(${88+(i%4)*6} ${46+side*16}) rotate(-10)" fill="#fff" stroke="var(--ink)" stroke-width="1.6">${star}</g>
@@ -31,5 +33,5 @@ function illustration(i) {
  <circle cx="57" cy="${side>0?32:94}" r="4" fill="var(--accent)"/>
  <circle cx="324" cy="90" r="3.5" fill="var(--accent)"/>
  </svg>
- <div class="drawing" aria-hidden="true"><div class="sticker" style="width:${w/size*100}%;height:${h/size*100}%;background-image:url(stickers-${Math.floor(i/16)}.png);background-size:${1254/w*100}% ${1254/h*100}%;background-position:${x/(1254-w)*100}% ${y/(1254-h)*100}%"></div></div>`
+ ${stickerFrames[i]?`<div class="drawing" aria-hidden="true"><div class="sticker" style="width:${w/size*100}%;height:${h/size*100}%;background-image:url(stickers-${Math.floor(i/16)}.png);background-size:${1254/w*100}% ${1254/h*100}%;background-position:${x/(1254-w)*100}% ${y/(1254-h)*100}%"></div></div>`:tile}`
 }
