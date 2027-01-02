@@ -1,6 +1,6 @@
 <h1 align="center"><a href="https://nexlevr.github.io/Internship-Task-Hub/"><img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/banners/internship-tasks.webp" alt="Nexlevr Internship Task Hub" width="100%"></a></h1>
 
-<p align="center">Find your course and open it on GitHub, as a PDF or on the Nexlevr website.<br>101 courses and 648 tasks in one searchable page.</p>
+<p align="center">Find your course and open it on GitHub, as a PDF or on the Nexlevr website.<br>96 courses and 648 tasks in one searchable page.</p>
 
 <p align="center"><a href="https://nexlevr.github.io/Internship-Task-Hub/"><strong>Open the Task Hub →</strong></a> &nbsp;|&nbsp; <a href="https://nexproof.janeeshp.com/"><strong>Submit on NexProof →</strong></a></p>
 
@@ -16,8 +16,8 @@
 |---|---|---|
 | **[New Era](https://nexlevr.github.io/Internship-Task-Hub/#new-era)** | College students and graduates | 44 courses in newer fields such as AI and cyber security, 352 tasks |
 | **[Traditional](https://nexlevr.github.io/Internship-Task-Hub/#traditional)** | College students and graduates | 37 long-running skills such as Python, AutoCAD and Tally, 296 tasks |
-| **[Class 6 to 9](https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9)** | School students | 8 reference guides |
-| **[Class 10 to 12](https://nexlevr.github.io/Internship-Task-Hub/#class-10-to-12)** | School students | 12 reference guides |
+| **[Class 6 to 9](https://nexlevr.github.io/Internship-Task-Hub/#class-6-to-9)** | School students | 7 guides on working with AI, Levels 1 and 2 |
+| **[Class 10 to 12](https://nexlevr.github.io/Internship-Task-Hub/#class-10-to-12)** | School students | 8 guides on working with AI, Levels 3 and 4 |
 
 ## New Era courses
 
@@ -130,14 +130,16 @@ Each course has 8 tasks over 3 levels, the same as New Era.
 | **CAD & Design** | [AutoCAD](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/AutoCAD/README.md) · [SolidWorks](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/SolidWorks/README.md) · [CATIA](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/CATIA/README.md) · [Revit & BIM](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Revit_and_BIM/README.md) · [Graphic Design](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Graphic_Design/README.md) |
 | **Business Software** | [SAP](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/SAP/README.md) · [Salesforce](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Salesforce/README.md) · [Tally & GST](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Tally_and_GST/README.md) · [Advanced Excel](https://github.com/Nexlevr/Internship-Tasks/blob/main/Traditional_Courses/Advanced_Excel/README.md) |
 
-## School students
+## School students: work with AI
 
-Reference guides with topics, key facts, trusted free links and study tips. There is nothing to submit.
+Guides that teach Class 6 to 12 students how AI chatbots work and how to use them well. Every guide has prompts to try. There is nothing to submit.
 
-| Class | Guides |
-|---|---|
-| **Class 6 to 9** | [Mathematics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Mathematics.md) · [Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Science.md) · [Social Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Social_Science.md) · [English](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/English.md) · [Computer Basics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Computer_Basics.md) · [Coding for Beginners](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Coding_for_Beginners.md) · [AI Basics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/AI_Basics.md) · [Online Safety](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Online_Safety.md) |
-| **Class 10 to 12** | [Class 10 Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Class_10_Science.md) · [Class 10 Social Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Class_10_Social_Science.md) · [Mathematics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Mathematics.md) · [Physics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Physics.md) · [Chemistry](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Chemistry.md) · [Biology](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Biology.md) · [Computer Science](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Computer_Science.md) · [Accountancy & Business Studies](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Accountancy_and_Business_Studies.md) · [Economics](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Economics.md) · [English](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/English.md) · [Board & Entrance Exam Prep](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Board_and_Entrance_Exam_Prep.md) · [Careers After Class 12](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Careers_After_Class_12.md) |
+| Level | Class | Students can | Guides |
+|---|---|---|---|
+| **Level 1: Understand** | Class 6 and 7 | Explain what a chatbot is, ask it a clear question and stay safe. | [What Is a Chatbot?](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/What_Is_a_Chatbot.md) · [Stay Safe with AI](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Stay_Safe_with_AI.md) · [Talking to AI](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Talking_to_AI.md) |
+| **Level 2: Use** | Class 8 and 9 | Write a good prompt, check the answer and use AI for learning without copying. | [Better Prompts](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Better_Prompts.md) · [Spot AI Mistakes](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Spot_AI_Mistakes.md) · [Learn with AI, Honestly](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Learn_with_AI_Honestly.md) · [Create with AI](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_6_to_9/Create_with_AI.md) |
+| **Level 3: Use well** | Class 10 | Explain how LLMs work, write strong prompts and use AI for study and research. | [How LLMs Work](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/How_LLMs_Work.md) · [Prompt Recipes](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Prompt_Recipes.md) · [Study and Revise with AI](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Study_and_Revise_with_AI.md) · [Research and Fact-Check](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Research_and_Fact_Check.md) |
+| **Level 4: Build** | Class 11 and 12 | Code with AI, build a small chatbot, connect it to your own notes and judge its risks. | [Code with AI](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Code_with_AI.md) · [Build Your First Chatbot](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Build_Your_First_Chatbot.md) · [AI with Your Own Notes](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/AI_with_Your_Own_Notes.md) · [Fair and Responsible AI](https://github.com/Nexlevr/Internship-Tasks/blob/main/School_Class_10_to_12/Fair_and_Responsible_AI.md) |
 
 ## <img src="https://raw.githubusercontent.com/Nexlevr/Nexlevr-Assets/main/thumbs/20-trophy.webp" height="44" align="absmiddle" alt=""> Submit your work on NexProof
 
@@ -164,7 +166,7 @@ Reference guides with topics, key facts, trusted free links and study tips. Ther
 | Search | Look up a course, skill or task across all four types. Press `/` to jump to the search box |
 | Course types | Switch between New Era, Traditional, Class 6 to 9 and Class 10 to 12 |
 | Categories | Filter by category or go straight to one course |
-| Preview | See a course's 8 tasks by level, or a school guide's topics and links |
+| Preview | See a course's 8 tasks by level, or a school guide's topics, prompts and links |
 | Saved courses | Bookmark courses. They stay in your browser, so they don't follow you to another device |
 | Grid and list views | Pick the layout you like |
 
@@ -173,8 +175,8 @@ Reference guides with topics, key facts, trusted free links and study tips. Ther
 | Repo | What's inside |
 |---|---|
 | [Nexlevr](https://github.com/Nexlevr/Nexlevr) | Start here. What we do, how the internship works and the FAQ |
-| [Internship-Tasks](https://github.com/Nexlevr/Internship-Tasks) | Tasks for 81 courses and guides for school students |
-| [NexLevr-Internship-Tasks-PDF](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF) | The same tasks and guides as 101 PDFs |
+| [Internship-Tasks](https://github.com/Nexlevr/Internship-Tasks) | Tasks for 81 courses and AI guides for school students |
+| [NexLevr-Internship-Tasks-PDF](https://github.com/Nexlevr/NexLevr-Internship-Tasks-PDF) | The same tasks and guides as 96 PDFs |
 | [Intern-Directory](https://github.com/Nexlevr/Intern-Directory) | The official list of interns and their IDs |
 | [Nexlevr-Assets](https://github.com/Nexlevr/Nexlevr-Assets) | Stickers, banners and brand colours |
 

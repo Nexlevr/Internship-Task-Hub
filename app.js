@@ -13,7 +13,7 @@ const tabs=$('#types');
 let type=Math.max(0,courseTypes.findIndex(t=>'#'+t.id===location.hash));
 let single=-1, cat=-1, savedOnly=false, saved=new Set(), timer;
 try { saved=new Set(JSON.parse(localStorage.getItem(savedKey)||'[]').filter(s=>domains.some(d=>key(d)===s))) }catch{}
-const idx=domains.map(d=>norm([d.name,categories[d.cat],d.skills,courseTypes[d.type].name,...d.tasks.map(t=>t[0]),...(d.topics||[]).flat()].join(' ')));
+const idx=domains.map(d=>norm([d.name,categories[d.cat],d.skills,courseTypes[d.type].name,...d.tasks.map(t=>t[0]),...(d.topics||[]).flat(),...(d.prompts||[]).map(p=>p[0]),d.level||'',d.classes||''].join(' ')));
 const ext='target="_blank" rel="noopener"';
 const formats=d=>`<div class="formats">${[['site','globe','NexLevr'],['github','github','GitHub'],['pdf','file-text','PDF']].filter(([key])=>d[key]).map(([key,icon,label])=>`<a href="${esc(d[key])}" ${ext} aria-label="${esc(d.name)} on ${label}" title="${esc(d.name)} · ${label}">${ico(icon)}${label}</a>`).join('')}</div>`;
 function card(d,i) {
@@ -21,7 +21,7 @@ function card(d,i) {
  return `<article data-id="${i}" class="card tint${i%6}">
  <div class="artwork">${illustration(i)}</div>
  <div class="meta"><h3><a href="${esc(key(d))}" ${ext}>${name}</a>${guide&&shownType(norm(q.value).split(' ').filter(Boolean))<0?`<small>${esc(courseTypes[d.type].name)}</small>`:''}</h3>
- <button class="preview" aria-label="Preview ${guide?'topics and links':'8 tasks across 3 levels'} for ${name}" aria-haspopup="dialog">${ico("book-open")}${guide?d.topics.length+' topics':'8 tasks'} <span></span>${ico(guide?"bookmark":"layers")}${guide?d.links.length+' free links':'3 levels'} ${ico("chevron-right")}</button></div>
+ <button class="preview" aria-label="Preview ${guide?'topics, prompts and links':'8 tasks across 3 levels'} for ${name}" aria-haspopup="dialog">${guide?`${ico('layers')}${d.level} <span></span>${ico('backpack')}${d.classes}`:`${ico('book-open')}8 tasks <span></span>${ico('layers')}3 levels`} ${ico("chevron-right")}</button></div>
  ${formats(d)}
  <button class="save" aria-label="Save ${name}" aria-pressed="${on}" title="${on?'Remove from saved':'Save course'}">${ico('bookmark')}</button>
  </article>`
@@ -62,7 +62,7 @@ function announce(msg){
  clearTimeout(timer);timer=setTimeout(()=>el.classList.remove('visible'),2300)
 }
 function preview(d,i){
- const guide=d.topics?`<section><h3>What you will learn</h3><ul class="topics">${d.topics.map(([n,t])=>`<li><b>${esc(n)}</b>${esc(t)}</li>`).join('')}</ul></section><section><h3>Free reference material</h3><ul>${d.links.map(([n,u],j)=>`<li><a href="${esc(u)}" ${ext}><span>${j+1}</span>${esc(n)}${ico('globe')}</a></li>`).join('')}</ul></section>`:'';
+ const guide=d.topics?`<section><h3>What you will learn</h3><ul class="topics">${d.topics.map(([n,t])=>`<li><b>${esc(n)}</b>${esc(t)}</li>`).join('')}</ul></section><section><h3>Try this</h3><ul class="topics">${d.prompts.map(([n,t])=>`<li><b>${esc(n)}</b>${esc(t)}</li>`).join('')}</ul></section><section><h3>Free links</h3><ul>${d.links.map(([n,u],j)=>`<li><a href="${esc(u)}" ${ext}><span>${j+1}</span>${esc(n)}${ico('globe')}</a></li>`).join('')}</ul></section>`:'';
  const taskBase=d.github.slice(0,-'README.md'.length);
  let levels=guide||['Beginner','Intermediate','Advanced'].map(level=>{
  let links=d.tasks.map(([title,path],j)=>path.startsWith(level+'/')?`<li><a href="${esc(taskBase+path)}" ${ext}><span>${j+1}</span>${esc(title)}${ico('github')}</a></li>`:'').join('');
@@ -70,7 +70,7 @@ function preview(d,i){
  }).join('');
  $('.modal').className=`modal tint${i%6}`;
  $('.modal').innerHTML=`<div class="summary"><button class="close" aria-label="Close preview">${ico('x')}</button>
- <span>${esc(categories[d.cat])}</span><h2 id="detailTitle">${esc(d.name)}</h2>${formats(d)}</div>
+ <span>${esc(d.classes?d.level+' · '+d.classes:categories[d.cat])}</span><h2 id="detailTitle">${esc(d.name)}</h2>${formats(d)}</div>
  <div class="tasklist">${levels}</div>`;
  $('.close').onclick=()=>popup.close();
  popup.showModal();$(".modal").scrollTop=0
